@@ -1,4 +1,6 @@
 # Privacy Policy for SnapQuotes App
+last updated on 04/09/2023
+
 ## 1. Data Collection
 SnapQuotes does not collect or store any personal data from its users. The app only accesses the photos and images stored on the user's device in order to perform image recognition and provide related quote suggestions.
 
