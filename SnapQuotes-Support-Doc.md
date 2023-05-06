@@ -3,12 +3,10 @@ SnapQuotes is an app that uses artificial intelligence to suggest relevant quote
 
 # To get started with SnapQuotes
 
-* Download and install the app from the App Store.
-* Launch the app and grant the necessary permissions to access your photo library.
-* Select an image from your photo library, or take a new photo to upload.
-* The app will automatically scan the image and suggest related quotes.
-
-Please note that some features of the app may require internet connectivity, such as accessing the App Store to unlock additional content. If you choose to unlock all features of the app, you will need to grant the app permission to access the internet.
+1. Download and install the app from the App Store.
+2. Launch the app and grant the necessary permissions to access your photo library.
+3. Select an image from your photo library, or take a new photo to upload.
+4. The app will automatically scan the image and suggest related quotes.
 
 # Troubleshooting
 If you encounter any issues while using SnapQuotes, please try the following steps:
