@@ -1,5 +1,5 @@
 # Privacy Policy for Segment Anything App
-last updated on 05/06/2023
+last updated on 05/09/2023
 
 At Segment Anything, we take our users' privacy seriously. We respect your privacy and are committed to protecting your personal information. This Privacy Policy outlines how we collect, use, and disclose your information when you use our app. Please read this policy carefully.
 
@@ -10,7 +10,7 @@ Segment Anything does not collect or store any personal data from its users. All
 We do not share any personal information or data with any third-party partners or affiliates.
 
 ## 3. Data Use
-We only use the data that is necessary to provide you with the app's services. We do not use your personal information or data for any other purpose.
+We only use the data that is necessary to provide you with the app's services, such as using camera and select image from photo library as the app input image. User data is processed locally on device. We do not use your personal information or data for any other purpose.
 
 ## 4. Data Linked to the User
 Segment Anything does not link any data to the user's identity, email, phone number or any other personal information. All data processed by the app is done so locally on the user's device.
