@@ -1,7 +1,5 @@
 # About
 SegmentAnything is built on top of Segment Anything Model (SAM)!!!    
-SAM is GPT For Computer Vision, relased by Meta. It is the first foundation model for Image Segmentation.    
-The corresponding web page for this model can be found at https://github.com/facebookresearch/segment-anything.    
 We take pride in bringing this powerful model to your mobile device.
 
 # To get started with Segment Anything
@@ -23,3 +21,6 @@ We value your feedback and suggestions for improving Segment Anything App.
 If you have any ideas or suggestions, please send them to [aidoge@yeah.net](mailto:aidoge@yeah.net)
 
 Thank you for using Segment Anything App!
+
+# Reference 
+The corresponding web page for this model can be found at https://github.com/facebookresearch/segment-anything.    
