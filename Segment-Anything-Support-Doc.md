@@ -1,5 +1,5 @@
 # About
-SegmentAnything is built on top of Segment Anything Model (SAM)!!!    
+SegmentAnything is built on top of open source Segment Anything Model (SAM)!!!    
 We take pride in bringing this powerful model to your mobile device.
 
 # To get started with Segment Anything
@@ -23,4 +23,4 @@ If you have any ideas or suggestions, please send them to [aidoge@yeah.net](mail
 Thank you for using Segment Anything App!
 
 # Reference 
-The corresponding web page for this model can be found at https://github.com/facebookresearch/segment-anything.    
+The corresponding web page for SAM can be found at https://github.com/facebookresearch/segment-anything.    
