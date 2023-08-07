@@ -1,4 +1,3 @@
-Privacy Policy for "Illustrate Llama"
 Effective Date: 2023-01-01
 
 Welcome to "Illustrate Llama"! We are committed to protecting your privacy, and this policy outlines the information we collect and how we use it.
