@@ -18,6 +18,8 @@ From time to time, we may update our Privacy Policy to reflect changes to our pr
 
 # 4. Contact Us
 
-If you have any questions or concerns about this Privacy Policy, please contact us at: ai-doge.
+If you have any questions or concerns about this Privacy Policy, please contact us at: ai-doge (aidoge.ys@gmail.com) .
 
 Disclaimer While we've made efforts to ensure the accuracy of this Privacy Policy template, this is a generic template, and you may need to customize it further to suit your specific application or legal requirements. Always consult with legal counsel when preparing a privacy policy for your application.
+
+aidoge.ys@gmail.com
