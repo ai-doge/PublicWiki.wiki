@@ -20,3 +20,6 @@ Segment Anything does not use any tracking technologies or collect any user beha
 
 ## 6. Privacy Links
 Segment Anything do not provide links to external websites.
+
+## 7. Contact Us
+aidoge.ys@gmail.com
