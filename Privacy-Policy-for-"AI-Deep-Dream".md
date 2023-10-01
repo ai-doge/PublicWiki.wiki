@@ -10,7 +10,7 @@ We don't collect or store any personal data. We don't access or use your private
 
 # 2. In-App Purchases
 
-"AI Deep Dream" offers optional in-app purchases that allow users to unlock a "Pro Mode". All transactions are processed securely through the Apple App Store, and we do not have access to your payment details or any other related personal data. Please consult Apple's privacy policy for information on how they handle your data during transactions.
+"AI Deep Dream" offers optional in-app purchases that allow users to unlock a "Expert Mode". All transactions are processed securely through the Apple App Store, and we do not have access to your payment details or any other related personal data. Please consult Apple's privacy policy for information on how they handle your data during transactions.
 
 # 3. Changes to This Privacy Policy
 
