@@ -1,16 +1,16 @@
 Effective Date: 2023-01-01
 
-Welcome to "TrainMyNet"! We are committed to protecting your privacy, and this policy outlines the information we collect and how we use it.
+Welcome to "NetTrainer"! We are committed to protecting your privacy, and this policy outlines the information we collect and how we use it.
 
 # 1. Information We Do Not Collect
 
-Given the nature of "TrainMyNet," we do not collect, store, or process any personal or private data from our users. The application is designed to operate entirely locally on your iOS device without requiring an internet connection. This means:
+Given the nature of "NetTrainer," we do not collect, store, or process any personal or private data from our users. The application is designed to operate entirely locally on your iOS device without requiring an internet connection. This means:
 
 We don't collect or store any personal data. We don't access or use your private content. We don't require an internet connection for functionality.
 
 # 2. In-App Purchases
 
-"TrainMyNet" offers optional in-app purchases that allow users to unlock a "Pro Mode". All transactions are processed securely through the Apple App Store, and we do not have access to your payment details or any other related personal data. Please consult Apple's privacy policy for information on how they handle your data during transactions.
+"NetTrainer" offers optional in-app purchases that allow users to unlock a "Pro Mode". All transactions are processed securely through the Apple App Store, and we do not have access to your payment details or any other related personal data. Please consult Apple's privacy policy for information on how they handle your data during transactions.
 
 # 3. Changes to This Privacy Policy
 
