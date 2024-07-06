@@ -1,5 +1,5 @@
 # Getting Started
-Pocket YOLO is an app that uses artificial intelligence to recognize anything in camera. The app does not require internet connectivity to function, and all processing is done locally on your device.
+Pocket YOLO is an app that uses artificial intelligence to recognize anything in realtime. The app does not require internet connectivity to function, and all processing is done locally on your device.
 
 # To get started with Pocket YOLO
 
