@@ -10,13 +10,14 @@ If you're using " for the first time, we recommend following these steps:
 3. Toggle "Pause Translation" to off (ensure it's not paused).
 
 
-
+## On-device Mode
 Our app leverages the built-in translation capabilities of macOS. To ensure complete privacy and offline functionality, users can configure the translation settings as follows:
 
 1. Open 'System Settings' on your Mac.
 2. Navigate to 'Language & Region'.
 3. Click on 'Translation Languages'.
 4. Check the box for 'Prefer offline translation'.
+
 
 ## Troubleshooting
 
