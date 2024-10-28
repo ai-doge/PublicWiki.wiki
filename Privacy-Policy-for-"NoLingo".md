@@ -1,6 +1,6 @@
 
 # Privacy Policy for NoLingo
-*Last updated on 20241026*
+*Last updated on 20241028*
 
 ## 1. Data Collection and Processing
 NoLingo captures real-time screen recordings solely for the purpose of extracting text for translation.
