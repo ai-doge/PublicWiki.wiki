@@ -13,10 +13,12 @@ If you're using " for the first time, we recommend following these steps:
 ## On-device Mode
 Our app leverages the built-in translation capabilities of macOS. To ensure complete privacy and offline functionality, users can configure the translation settings as follows:
 
-1. Open 'System Settings' on your Mac.
-2. Navigate to 'Language & Region'.
-3. Click on 'Translation Languages'.
-4. Check the box for 'Prefer offline translation'.
+1. On your Mac, choose Apple menu  > System Settings, click General in the sidebar, then click Language & Region. (You may need to scroll down.)
+2. Click Translation Languages.
+3. Click Download for each language you want to use. To remove a language you downloaded, click Remove.
+4. To process translations on your Mac, even when connected to the internet, select On-Device Mode.
+Click Done.
+5. By enabling this option, you ensure that all translations are performed locally on your device, without relying on any server-side processing. While this guarantees maximum privacy and allows the app to function without an internet connection, please note that it may affect translation accuracy.
 
 
 ## Troubleshooting
