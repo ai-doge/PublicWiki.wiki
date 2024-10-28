@@ -3,8 +3,8 @@
 *Last updated on 20241026*
 
 ## 1. Data Collection and Processing
-NoLingo captures real-time screen recordings solely for the purpose of extracting text for translation. These screen recordings are processed immediately and are not stored by NoLingo.
-The extracted text may be processed either through macOS's built-in translation API (which may use server-side processing) or locally on your device. No other third parties have access to your data.
+NoLingo captures real-time screen recordings solely for the purpose of extracting text for translation.
+The extracted text may be processed either through macOS's built-in translation API (which may use server-side processing) or locally on your device.
 
 Our app leverages the built-in translation capabilities of macOS. To ensure complete privacy and offline functionality, users can configure the translation settings as follows:
 
@@ -14,7 +14,6 @@ Our app leverages the built-in translation capabilities of macOS. To ensure comp
 4. To process translations on your Mac, even when connected to the internet, select On-Device Mode.
 Click Done.
 5. By enabling this option, you ensure that all translations are performed locally on your device, without relying on any server-side processing. While this guarantees maximum privacy and allows the app to function without an internet connection, please note that it may affect translation accuracy.
-
 
 ## 2. Data Use
 NoLingo uses screen data to provide real-time translation services with minimal user interaction. The app processes screen content automatically to deliver immediate translations without requiring manual text input or additional user actions.
