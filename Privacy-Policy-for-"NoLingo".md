@@ -26,8 +26,8 @@ Data handling varies based on your translation mode:
 
 No third-party applications or servers have access to your screen data or extracted text. The only potential external processing is through Apple's official translation services when offline mode is not enabled.
 
-## 3. Data Security
-NoLingo does not have access to user data and cannot cause any privacy leaks.
+## 3. Data Storage
+NoLingo does not store any screen recording data. No temporary or permanent storage of screen captures occurs.
 
 ## 4. No Data Linking
 NoLingo does not link any data to the user's identity, email, phone number, or any other personal information. The app operates independently on each device without any user accounts or profiles.
