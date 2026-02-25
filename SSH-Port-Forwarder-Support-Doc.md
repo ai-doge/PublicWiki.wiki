@@ -1,10 +1,10 @@
-# Mac SSH Proxy Support Doc
+# SSH Port Forwarder Support Doc
 
 ## Getting Started
 
-Mac SSH Proxy (MacSSHPortForwarder) is a macOS app that creates SSH port forwards and SOCKS proxies. You configure remote hosts, ports, and authentication (password or private key), then start a forward to get a local port or SOCKS proxy without leaving the terminal or changing your SSH config. The app can run in the menu bar for quick start/stop. Your configurations, passwords (in Keychain), and key file access stay on your Mac; the app does not upload your data.
+SSH Port Forwarder (MacSSHPortForwarder) is a macOS app that creates SSH port forwards and SOCKS proxies. You configure remote hosts, ports, and authentication (password or private key), then start a forward to get a local port or SOCKS proxy without leaving the terminal or changing your SSH config. The app can run in the menu bar for quick start/stop. Your configurations, passwords (in Keychain), and key file access stay on your Mac; the app does not upload your data.
 
-## To get started with Mac SSH Proxy
+## To get started with SSH Port Forwarder
 
 1. Download and install the app (from the App Store or your distribution channel).
 2. Launch the app. You can use the main window to manage configurations or the menu bar icon for quick access.
@@ -45,7 +45,7 @@ If you use **Private Key** authentication and select a key file in the app:
 
 ## Feedback and Suggestions
 
-We value your feedback and suggestions for improving Mac SSH Proxy.  
+We value your feedback and suggestions for improving SSH Port Forwarder.  
 If you have any ideas or suggestions, please send them to **aidoge@yeah.net**.
 
-Thank you for using Mac SSH Proxy!
+Thank you for using SSH Port Forwarder!
