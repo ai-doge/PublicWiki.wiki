@@ -1,8 +1,8 @@
-# Privacy Policy for "MacSSHPortForwarder" (Mac SSH Proxy)
+# Privacy Policy for "SSH Port Forwarder" (SSH Port Forwarder)
 
 **Effective Date:** 2025-02-21
 
-Welcome to MacSSHPortForwarder (Mac SSH Proxy). We are committed to protecting your privacy. This policy describes what data the app uses and where it stays.
+Welcome to SSH Port Forwarder. We are committed to protecting your privacy. This policy describes what data the app uses and where it stays.
 
 ## 1. We Do Not Collect, Upload, or Leak Your Data
 
@@ -26,4 +26,4 @@ If you have questions or concerns about this Privacy Policy or how the app handl
 
 ---
 
-*Disclaimer: This policy describes our practices for MacSSHPortForwarder. You may need to adapt it for your specific distribution or legal requirements. Consider consulting legal counsel when publishing a privacy policy for your application.*
+*Disclaimer: This policy describes our practices for SSH Port Forwarder. You may need to adapt it for your specific distribution or legal requirements. Consider consulting legal counsel when publishing a privacy policy for your application.*
