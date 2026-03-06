@@ -1,5 +1,5 @@
 <!-- lang-nav -->
-🌐 [English](../Privacy-Policy.md) · [العربية](Privacy-Policy.ar-SA.md) · [Deutsch](Privacy-Policy.de-DE.md) · [Español](Privacy-Policy.es-ES.md) · [Français](Privacy-Policy.fr-FR.md) · [Italiano](Privacy-Policy.it.md) · [日本語](Privacy-Policy.ja.md) · **한국어** · [Nederlands](Privacy-Policy.nl-NL.md) · [Português (BR)](Privacy-Policy.pt-BR.md) · [Русский](Privacy-Policy.ru.md) · [ภาษาไทย](Privacy-Policy.th.md) · [Türkçe](Privacy-Policy.tr.md) · [简体中文](Privacy-Policy.zh-Hans.md) · [繁體中文](Privacy-Policy.zh-Hant.md)
+🌐 [English](SSHPortForwarder-Privacy-Policy.md) · [العربية](SSHPortForwarder-Privacy-Policy.ar-SA.md) · [Deutsch](SSHPortForwarder-Privacy-Policy.de-DE.md) · [Español](SSHPortForwarder-Privacy-Policy.es-ES.md) · [Français](SSHPortForwarder-Privacy-Policy.fr-FR.md) · [Italiano](SSHPortForwarder-Privacy-Policy.it.md) · [日本語](SSHPortForwarder-Privacy-Policy.ja.md) · **한국어** · [Nederlands](SSHPortForwarder-Privacy-Policy.nl-NL.md) · [Português (BR)](SSHPortForwarder-Privacy-Policy.pt-BR.md) · [Русский](SSHPortForwarder-Privacy-Policy.ru.md) · [ภาษาไทย](SSHPortForwarder-Privacy-Policy.th.md) · [Türkçe](SSHPortForwarder-Privacy-Policy.tr.md) · [简体中文](SSHPortForwarder-Privacy-Policy.zh-Hans.md) · [繁體中文](SSHPortForwarder-Privacy-Policy.zh-Hant.md)
 
 ---
 <!-- /lang-nav -->

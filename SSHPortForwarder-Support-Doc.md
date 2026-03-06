@@ -1,5 +1,5 @@
 <!-- lang-nav -->
-🌐 [العربية](Support-Doc.ar-SA.md) · [Deutsch](Support-Doc.de-DE.md) · [Español](Support-Doc.es-ES.md) · [Français](Support-Doc.fr-FR.md) · [Italiano](Support-Doc.it.md) · [日本語](Support-Doc.ja.md) · [한국어](Support-Doc.ko.md) · [Nederlands](Support-Doc.nl-NL.md) · [Português (BR)](Support-Doc.pt-BR.md) · [Русский](Support-Doc.ru.md) · [ภาษาไทย](Support-Doc.th.md) · [Türkçe](Support-Doc.tr.md) · [简体中文](Support-Doc.zh-Hans.md) · [繁體中文](Support-Doc.zh-Hant.md)
+🌐 [العربية](SSHPortForwarder-Support-Doc.ar-SA.md) · [Deutsch](SSHPortForwarder-Support-Doc.de-DE.md) · [Español](SSHPortForwarder-Support-Doc.es-ES.md) · [Français](SSHPortForwarder-Support-Doc.fr-FR.md) · [Italiano](SSHPortForwarder-Support-Doc.it.md) · [日本語](SSHPortForwarder-Support-Doc.ja.md) · [한국어](SSHPortForwarder-Support-Doc.ko.md) · [Nederlands](SSHPortForwarder-Support-Doc.nl-NL.md) · [Português (BR)](SSHPortForwarder-Support-Doc.pt-BR.md) · [Русский](SSHPortForwarder-Support-Doc.ru.md) · [ภาษาไทย](SSHPortForwarder-Support-Doc.th.md) · [Türkçe](SSHPortForwarder-Support-Doc.tr.md) · [简体中文](SSHPortForwarder-Support-Doc.zh-Hans.md) · [繁體中文](SSHPortForwarder-Support-Doc.zh-Hant.md)
 
 ---
 <!-- /lang-nav -->
