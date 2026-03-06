@@ -4,13 +4,13 @@
 
 ## SSH Port Forwarder
 
-**[Support Doc](SSHPortForwarder/Support-Doc/Support-Doc)**
+**[Support Doc](SSHPortForwarder-Support-Doc)**
 
-[العربية](SSHPortForwarder/Support-Doc/Support-Doc.ar-SA) · [Deutsch](SSHPortForwarder/Support-Doc/Support-Doc.de-DE) · [Español](SSHPortForwarder/Support-Doc/Support-Doc.es-ES) · [Français](SSHPortForwarder/Support-Doc/Support-Doc.fr-FR) · [Italiano](SSHPortForwarder/Support-Doc/Support-Doc.it) · [日本語](SSHPortForwarder/Support-Doc/Support-Doc.ja) · [한국어](SSHPortForwarder/Support-Doc/Support-Doc.ko) · [Nederlands](SSHPortForwarder/Support-Doc/Support-Doc.nl-NL) · [Português](SSHPortForwarder/Support-Doc/Support-Doc.pt-BR) · [Русский](SSHPortForwarder/Support-Doc/Support-Doc.ru) · [ภาษาไทย](SSHPortForwarder/Support-Doc/Support-Doc.th) · [Türkçe](SSHPortForwarder/Support-Doc/Support-Doc.tr) · [简体中文](SSHPortForwarder/Support-Doc/Support-Doc.zh-Hans) · [繁體中文](SSHPortForwarder/Support-Doc/Support-Doc.zh-Hant)
+[العربية](SSHPortForwarder-Support-Doc.ar-SA) · [Deutsch](SSHPortForwarder-Support-Doc.de-DE) · [Español](SSHPortForwarder-Support-Doc.es-ES) · [Français](SSHPortForwarder-Support-Doc.fr-FR) · [Italiano](SSHPortForwarder-Support-Doc.it) · [日本語](SSHPortForwarder-Support-Doc.ja) · [한국어](SSHPortForwarder-Support-Doc.ko) · [Nederlands](SSHPortForwarder-Support-Doc.nl-NL) · [Português](SSHPortForwarder-Support-Doc.pt-BR) · [Русский](SSHPortForwarder-Support-Doc.ru) · [ภาษาไทย](SSHPortForwarder-Support-Doc.th) · [Türkçe](SSHPortForwarder-Support-Doc.tr) · [简体中文](SSHPortForwarder-Support-Doc.zh-Hans) · [繁體中文](SSHPortForwarder-Support-Doc.zh-Hant)
 
-**[Privacy Policy](SSHPortForwarder/Privacy-Policy/Privacy-Policy)**
+**[Privacy Policy](SSHPortForwarder-Privacy-Policy)**
 
-[العربية](SSHPortForwarder/Privacy-Policy/Privacy-Policy.ar-SA) · [Deutsch](SSHPortForwarder/Privacy-Policy/Privacy-Policy.de-DE) · [Español](SSHPortForwarder/Privacy-Policy/Privacy-Policy.es-ES) · [Français](SSHPortForwarder/Privacy-Policy/Privacy-Policy.fr-FR) · [Italiano](SSHPortForwarder/Privacy-Policy/Privacy-Policy.it) · [日本語](SSHPortForwarder/Privacy-Policy/Privacy-Policy.ja) · [한국어](SSHPortForwarder/Privacy-Policy/Privacy-Policy.ko) · [Nederlands](SSHPortForwarder/Privacy-Policy/Privacy-Policy.nl-NL) · [Português](SSHPortForwarder/Privacy-Policy/Privacy-Policy.pt-BR) · [Русский](SSHPortForwarder/Privacy-Policy/Privacy-Policy.ru) · [ภาษาไทย](SSHPortForwarder/Privacy-Policy/Privacy-Policy.th) · [Türkçe](SSHPortForwarder/Privacy-Policy/Privacy-Policy.tr) · [简体中文](SSHPortForwarder/Privacy-Policy/Privacy-Policy.zh-Hans) · [繁體中文](SSHPortForwarder/Privacy-Policy/Privacy-Policy.zh-Hant)
+[العربية](SSHPortForwarder-Privacy-Policy.ar-SA) · [Deutsch](SSHPortForwarder-Privacy-Policy.de-DE) · [Español](SSHPortForwarder-Privacy-Policy.es-ES) · [Français](SSHPortForwarder-Privacy-Policy.fr-FR) · [Italiano](SSHPortForwarder-Privacy-Policy.it) · [日本語](SSHPortForwarder-Privacy-Policy.ja) · [한국어](SSHPortForwarder-Privacy-Policy.ko) · [Nederlands](SSHPortForwarder-Privacy-Policy.nl-NL) · [Português](SSHPortForwarder-Privacy-Policy.pt-BR) · [Русский](SSHPortForwarder-Privacy-Policy.ru) · [ภาษาไทย](SSHPortForwarder-Privacy-Policy.th) · [Türkçe](SSHPortForwarder-Privacy-Policy.tr) · [简体中文](SSHPortForwarder-Privacy-Policy.zh-Hans) · [繁體中文](SSHPortForwarder-Privacy-Policy.zh-Hant)
 
 ---
 
