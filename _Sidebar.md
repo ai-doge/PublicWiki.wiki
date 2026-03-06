@@ -15,8 +15,8 @@
 ---
 
 ## NoLingo
-- [Support Doc]("NoLingo"-Support-Doc)
-- [Privacy Policy](Privacy-Policy-for-"NoLingo")
+- [Support Doc](NoLingo-Support-Doc)
+- [Privacy Policy](Privacy-Policy-for-NoLingo)
 
 ## AI Pocket Meme
 - [Support Doc](AI-Pocket-Meme-App-Support-Doc)
@@ -48,7 +48,7 @@
 
 ## Paste Saga
 - [Support Doc](Paste-Saga-Support-Doc)
-- [Privacy Policy](Privacy-Policy-for-"Paste-Saga")
+- [Privacy Policy](Privacy-Policy-for-Paste-Saga)
 
 ## Pocket YOLO
 - [Support Doc](Pocket-YOLO--Support-Doc)
@@ -74,16 +74,16 @@
 - [Privacy Policy](Privacy-Policy-for-SnapQuotes-App)
 
 ## AI Deep Dream
-- [Privacy Policy](Privacy-Policy-for-"AI-Deep-Dream")
+- [Privacy Policy](Privacy-Policy-for-AI-Deep-Dream)
 
 ## Illustrate Llama
-- [Privacy Policy](Privacy-Policy-for-"Illustrate-Llama")
+- [Privacy Policy](Privacy-Policy-for-Illustrate-Llama)
 
 ## NetTrainer
-- [Privacy Policy](Privacy-Policy-for-"NetTrainer")
+- [Privacy Policy](Privacy-Policy-for-NetTrainer)
 
 ## nanoGPT
-- [Privacy Policy](Privacy-Policy-for-"nanoGPT")
+- [Privacy Policy](Privacy-Policy-for-nanoGPT)
 
 ---
 
