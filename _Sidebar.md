@@ -42,6 +42,10 @@
 - [Support Doc](Support-Documentation-for-Infinite-Album)
 - [Privacy Policy](Privacy-Policy-for-Infinite-Album)
 
+## LeetAICoder
+- [Support Doc](LeetAICoder-Support-Doc)
+- [Privacy Policy](Privacy-Policy-for-LeetAICoder-App)
+
 ## LLM Riddles
 - [Support Doc](LLM-Riddles-Support-Doc)
 - [Privacy Policy](Privacy-Policy-for-LLM-Riddles-App)
