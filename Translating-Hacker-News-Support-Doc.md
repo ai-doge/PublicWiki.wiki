@@ -1,4 +1,4 @@
-# My Hacker News — Support & User Guide
+# Translating Hacker News — Support & User Guide
 
 _Last updated: 2026-04-26_
 

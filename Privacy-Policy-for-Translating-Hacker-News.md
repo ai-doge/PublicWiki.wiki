@@ -1,8 +1,8 @@
-# Privacy Policy — My Hacker News
+# Privacy Policy — Translating Hacker News
 
 _Last updated: 2026-04-26_
 
-My Hacker News ("the App") is built and maintained by the AI Doge team. We believe in keeping your data on your device. This policy explains exactly what the App does — and does not — do with your information.
+Translating Hacker News ("the App") is built and maintained by the AI Doge team. We believe in keeping your data on your device. This policy explains exactly what the App does — and does not — do with your information.
 
 ## 1. Information We Do Not Collect
 

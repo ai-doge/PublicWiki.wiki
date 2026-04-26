@@ -18,9 +18,9 @@
 - [Support Doc](NoLingo-Support-Doc)
 - [Privacy Policy](Privacy-Policy-for-NoLingo)
 
-## My Hacker News
-- [Support Doc](My-Hacker-News-Support-Doc)
-- [Privacy Policy](Privacy-Policy-for-My-Hacker-News)
+## Translating Hacker News
+- [Support Doc](Translating-Hacker-News-Support-Doc)
+- [Privacy Policy](Privacy-Policy-for-Translating-Hacker-News)
 
 ## AI Pocket Meme
 - [Support Doc](AI-Pocket-Meme-App-Support-Doc)
