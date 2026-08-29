@@ -1,6 +1,8 @@
 # 诗云 App 隐私政策
 更新时间 20230807
 
+[English](Privacy-Policy-for-Poetry-for-Photos-App)
+
 ## 数据收集
 诗云 App 不会收集以下任何类型的用户个人信息：
 * 姓名

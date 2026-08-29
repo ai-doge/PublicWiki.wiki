@@ -99,9 +99,9 @@
 - [支持说明](AI藏头诗-支持说明)
 - [隐私政策](AI藏头诗---隐私政策，免责申明)
 
-## 诗云
-- [支持说明](诗云-支持说明)
-- [隐私政策](诗云-App-隐私政策，免责申明)
+## 诗云 / Poetry for Photos
+- [支持说明](诗云-支持说明) · [Support Doc](Poetry-for-Photos-Support-Doc)
+- [隐私政策](诗云-App-隐私政策，免责申明) · [Privacy Policy](Privacy-Policy-for-Poetry-for-Photos-App)
 
 ## 智选鸡汤
 - [说明](智选鸡汤)
